@@ -1,4 +1,4 @@
-Welcome to the TeensyWiki, a place for information about the [PJRC](https://www.pjrc.com) Teensy microcontroller products, including:
+Welcome to the **TeensyWiki**, a place for information about the [PJRC](https://www.pjrc.com) Teensy microcontroller products, including:
 
 * [Teensy 4.0](Teensy-4.0)
 * [Teensy 3.6](Teensy-3.6)
@@ -21,5 +21,7 @@ As well as peripherals and accessories:
 * [Teensy Audio Adapter Board](Teensy-Audio-Adapter-Board)
 * [Color Touchscreen](Color-Touchscreen)
 * [Prop Shield](Prop-Shield)
+
+### Frequently Asked Questions
 
 _This is a work in progress, please contribute by editing this page!_
