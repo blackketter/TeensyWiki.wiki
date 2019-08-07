@@ -1,7 +1,8 @@
 Welcome to the TeensyWiki, a place for information about the [PJRC](https://www.pjrc.com) Teensy microcontroller products, including:
 
-* Teensy 4.0
-* Teensy 3.5/3.6
+* [Teensy 4.0](Teensy-4.0)
+* Teensy 3.6
+* Teensy 3.5
 * Teensy 3.1/3.2
 * Teensy LC
 * Teensy 2.0
