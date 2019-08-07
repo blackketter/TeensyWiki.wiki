@@ -6,7 +6,7 @@ Welcome to the TeensyWiki, a place for information about the [PJRC](https://www.
 * [Teensy 3.1/3.2](Teensy-3.2)
 * [Teensy LC](Teensy-LC)
 * [Teensy 2.0](Teensy-2.0)
-* [Teensy++ 2.0](TeensyPlusPlus-2.0)
+* [Teensy++ 2.0](TeensyPP-2.0)
 * [Compare Teensy Devices](Compare)
 
 And supporting software:
